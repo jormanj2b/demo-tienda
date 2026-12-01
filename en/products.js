@@ -1,6 +1,6 @@
 'use strict';
 window.PRODUCTS = [
-  { id: 'taza-avena', n: 'Oat Mug', p: 34, img: 'taza', cat: 'Mugs', stock: 9, size: '12 oz · 3.5 × 3 in',
+  { id: 'taza-avena', n: 'Oat Mug', p: 34, img: 'taza', variantImages: ['taza', 'taza-arena'], cat: 'Mugs', stock: 9, size: '12 oz · 3.5 × 3 in',
     t: 'Stoneware in a matte oat glaze, with the base left bare so the clay shows. A wide handle you can grip even in winter gloves.',
     v: ['Oat', 'Sand'] },
   { id: 'plato-oxido', n: 'Rust Dinner Plate', p: 42, img: 'plato', cat: 'Plates', stock: 6, size: '10.25 in across',
@@ -9,7 +9,7 @@ window.PRODUCTS = [
   { id: 'florero-semilla', n: 'Seed Bud Vase', p: 38, img: 'jarron', cat: 'Decor', stock: 4, size: '5.5 in tall',
     t: 'A small, narrow-necked vase for a single stem. Speckled cream glaze, watertight.',
     v: ['Speckled cream'] },
-  { id: 'set-espresso', n: 'Sage Espresso Set', p: 46, img: 'espresso', cat: 'Mugs', stock: 7, size: '2 cups · 3 oz each',
+  { id: 'set-espresso', n: 'Sage Espresso Set', p: 46, img: 'espresso', variantImages: ['espresso', 'espresso-avena'], cat: 'Mugs', stock: 7, size: '2 cups · 3 oz each',
     t: 'Two handleless cups for espresso or a cortado. Sage green glaze over a terracotta base.',
     v: ['Sage', 'Oat'] },
   { id: 'bowl-noche', n: 'Night Bowl', p: 58, img: 'bowl', cat: 'Plates', stock: 3, size: '8.75 in across · 1.5 qt',
