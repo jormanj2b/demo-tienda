@@ -21,55 +21,38 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/instrument-serif-normal-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="fonts.css">
-<link rel="stylesheet" href="styles.css?v=5">
-<script src="cart-state.js"></script>
+<link rel="stylesheet" href="styles.css?v=5"><link rel="stylesheet" href="shop.css?v=6">
+
 <script src="cookies.js?v=1" defer data-key="demo-tienda" data-owner="Barro Lento" data-accent="#5E6E58"></script>
 </head>
-<body data-reveal=".section-head, .steps li, .cols > div, .taller h2" data-page="cart">
+<body  data-page="cart">
 <a class="skip" href="#main">Saltar al contenido</a>
 <div class="demo-bar"><strong>Tienda de demostración:</strong> no se cobra ni se envía nada. Hecha por <a href="https://jormanbravo.com/">Jorman Bravo · Desarrollo web</a> <a class="lang-switch" href="en/cart.html" hreflang="en" lang="en">English</a></div>
 <header class="top">
   <a class="logo" href="./">Barro Lento</a>
-  <nav aria-label="Principal"><a href="./#tienda">Catálogo</a><a href="./#taller">El taller</a><a href="./#envios">Envíos</a></nav>
-  <a class="cart-link" href="carrito.html" aria-label="Ver carrito">
+  <nav aria-label="Principal"><a href="./#tienda">Catálogo</a><a href="./#taller">El taller</a><a href="./#envios">Envíos y devoluciones</a><br><a href="gestion.html">Panel de gestión demo</a><a href="gestion.html">Gestión demo</a></nav><a class="cart-link" href="carrito.html" aria-label="Ver carrito">
     <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M5 8h14l-1.2 11.2a1 1 0 0 1-1 .8H7.2a1 1 0 0 1-1-.8L5 8z" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M9 8V6a3 3 0 0 1 6 0v2" fill="none" stroke="currentColor" stroke-width="1.7"/></svg>
-    <span>Carrito</span><span class="badge" id="cart-count" hidden>0</span>
+    <span>Carrito</span><span class="badge" id="cart-count">0</span>
   </a>
 </header>
 <main id="main">
 <section class="section cart">
   <h1>Tu carrito</h1>
   <div id="empty" class="empty" hidden><p class="empty-lead">Tu carrito está vacío. Tres piezas para empezar:</p><ul class="empty-picks"><li><a href="producto.html?p=taza-avena"><img src="img/taza-400.webp" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Taza Avena</span><span class="muted">$34</span></a></li><li><a href="producto.html?p=bowl-noche"><img src="img/bowl-400.webp" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Bowl Noche</span><span class="muted">$58</span></a></li><li><a href="producto.html?p=florero-semilla"><img src="img/jarron-400.webp" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Florero Semilla</span><span class="muted">$38</span></a></li></ul><a class="btn" href="./#tienda">Ver toda la tienda</a></div>
-  <div id="cart-body" class="cart-grid">
+  <div id="cart-body" class="cart-grid" hidden>
     <div>
       <ul class="lines" id="lines"></ul>
-      <form id="checkout" class="checkout" novalidate>
-        <h2>Datos de entrega</h2>
-        <div class="f"><label for="email">Correo</label><input id="email" type="email" autocomplete="email" maxlength="80" aria-describedby="err-email"><p class="error" id="err-email" aria-live="polite" hidden></p></div>
-        <div class="f"><label for="nombre">Nombre y apellido</label><input id="nombre" autocomplete="name" minlength="3" maxlength="80" pattern="\p{L}(?:[\p{L}\p{M}]|[' ’\-](?=\p{L}))*" spellcheck="false" aria-describedby="err-nombre"><p class="error" id="err-nombre" aria-live="polite" hidden></p></div>
-        <div class="f"><label for="direccion">Dirección</label><input id="direccion" autocomplete="street-address" maxlength="120"><p class="error" id="err-direccion" aria-live="polite" hidden></p></div>
-        <div class="f-row">
-          <div class="f"><label for="ciudad">Ciudad</label><input id="ciudad" autocomplete="address-level2" maxlength="60" pattern="\p{L}(?:[\p{L}\p{M}]|[' ’\-](?=\p{L}))*"><p class="error" id="err-ciudad" aria-live="polite" hidden></p></div>
-          <div class="f"><label for="zip">ZIP</label><input id="zip" inputmode="numeric" autocomplete="postal-code" maxlength="5" pattern="[0-9]{5}" aria-describedby="err-zip"><p class="error" id="err-zip" aria-live="polite" hidden></p></div>
-        </div>
-        <fieldset class="pay">
-          <legend>Pago</legend>
-          <p class="demo-note">Demo: aquí iría la pasarela (Stripe, PayPal o la que use el negocio). En esta prueba no se pide ni se guarda ningún dato de tarjeta.</p>
-          <label><input type="radio" name="pago" checked> Tarjeta (pasarela segura)</label>
-          <label><input type="radio" name="pago"> PayPal</label>
-        </fieldset>
-        <button class="btn btn-block" type="submit">Confirmar pedido de prueba</button>
-      </form>
+      <form id="checkout" class="checkout"><p class="kicker">02 / CHECKOUT DEMO</p><h2>Completa tu pedido</h2><p>Simula una compra sin introducir datos personales. No hay pagos ni envíos reales.</p><fieldset class="pay"><legend>Entrega de ejemplo</legend><label><input type="radio" name="delivery" value="shipping" checked> Envío estándar · $9 / gratis desde $120</label><label><input type="radio" name="delivery" value="pickup"> Retiro en taller · gratis</label></fieldset><label class="consent"><input type="checkbox" required> <span>He leído la <a href="privacidad.html">política de privacidad</a> y entiendo que es una simulación.</span></label><button class="btn btn-block" type="submit">Confirmar pedido de prueba</button><p role="status" id="checkout-status" class="muted"></p></form>
     </div>
     <aside class="totals" aria-label="Resumen">
       <dl><dt>Subtotal</dt><dd id="t-sub"></dd><dt>Envío</dt><dd id="t-ship"></dd><dt class="t">Total</dt><dd class="t" id="t-total"></dd></dl>
-      <p class="muted" id="ship-note"></p>
+      <progress id="shipping-progress" max="120" value="0"></progress><p class="muted" id="ship-note"></p>
     </aside>
   </div>
   <div id="done" class="done" hidden tabindex="-1">
     <p class="kicker">Pedido de prueba recibido</p>
     <h2>Gracias. Tu número es <span id="done-num"></span></h2>
-    <p>Total <strong id="done-total"></strong>. En la tienda real te llegaría un correo a <strong id="done-mail"></strong> con el seguimiento de UPS.</p>
+    <p>Total: <strong id="done-total"></strong>. Consulta el pedido ficticio desde el panel de gestión.</p>
     <p class="muted">No se ha cobrado nada: esto es una demostración.</p>
     <a class="btn" href="./">Volver a la tienda</a>
   </div>
@@ -78,14 +61,14 @@
 <footer class="foot">
   <div class="foot-grid">
     <p><span class="logo">Barro Lento</span><br>Cerámica hecha a mano en Miami. Negocio ficticio creado para un portafolio.</p>
-    <p><a href="privacidad.html">Privacidad</a><br><a href="./#envios">Envíos y devoluciones</a></p>
+    <p><a href="privacidad.html">Privacidad</a><br><a href="./#envios">Envíos y devoluciones</a><br><a href="gestion.html">Panel de gestión demo</a></p>
     <p>Tienda diseñada y programada por <a href="https://jormanbravo.com/">Jorman Bravo · Desarrollo web</a></p>
   </div>
 </footer>
 <p class="toast" id="toast" role="status" hidden></p>
 <script src="products.js" defer></script>
-<script src="app.js?v=2" defer></script>
-<script src="reveal.js" defer></script>
-<script data-goatcounter="https://jormanj2b.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script src="shop.js?v=6" defer></script>
+
+
 </body>
 </html>
