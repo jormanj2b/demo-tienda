@@ -6,3 +6,5 @@ html{scroll-behavior:smooth;scroll-padding-top:92px}body{overflow-x:clip}.demo-b
 @media(max-width:350px){.grid{grid-template-columns:1fr}.catalog-tools label{min-width:100%}.cart .line{grid-template-columns:52px minmax(0,1fr) 52px}.cart .line input{width:52px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
 @media print{.top,.demo-bar,.foot,.btn,.ck-banner,.ck-dialog,.edit-fields,.manage-actions{display:none!important}body{background:white}.manage-grid{display:block}.manage-panel{break-inside:avoid}.section{padding:0}}
+
+.fly-piece{left:0;top:0}.editorial-hero img,.card-photo img,.p-img{border-radius:0}.cart-empty #empty[hidden]{display:none!important}.cart .done h2{overflow-wrap:anywhere}.card a::before{pointer-events:none}.zoom-trigger img{width:100%}.toast{overflow-wrap:anywhere}.card-actions .btn{white-space:normal}.top nav a{flex-shrink:0}
