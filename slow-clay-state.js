@@ -1,4 +1,4 @@
-export const LANGUAGE_KEY = 'jb_site_lang';
+export const LANGUAGE_KEY = 'jb_lang';
 export const STATE_KEY = 'slow-clay-v1';
 
 export const finishes = {
@@ -52,7 +52,7 @@ export function readStorage(key) {
 export function readLanguage() {
   const query = new URLSearchParams(location.search).get('lang');
   const route = document.documentElement.dataset.locale === 'en' ? 'en' : null;
-  return [query, route, readStorage(LANGUAGE_KEY)].find(value => value === 'es' || value === 'en') || 'es';
+  return [query, route, readStorage(LANGUAGE_KEY), readStorage('jb_site_lang')].find(value => value === 'es' || value === 'en') || 'es';
 }
 
 function migrate() {
