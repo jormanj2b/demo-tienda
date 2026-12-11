@@ -17,3 +17,8 @@ html{scroll-behavior:smooth;scroll-padding-top:92px}body{overflow-x:clip}.demo-b
 
 /* Remove process numerals, retain semantic list and spacing. */
 .steps li{display:grid;grid-template-columns:minmax(0,1fr);gap:5px;padding:16px 0}.steps li::before{content:none;display:none}.steps li b,.steps li span{grid-column:1}.steps li:hover{padding-left:0}.steps li b{font-size:16px}.steps li span{line-height:1.5}
+
+/* Reserve the cart area before shop.js fills it (no footer shift) */
+#main > .section.cart { min-height: 560px; }
+@media (min-width: 800px) { #main > .section.cart { min-height: 640px; } }
+@media (min-width: 1200px) { #main > .section.cart { min-height: 740px; } }
