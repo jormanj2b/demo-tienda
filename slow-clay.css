@@ -123,7 +123,7 @@ body[data-page="admin"] .top-mark { justify-self: center; }
 .product h3 { font: 600 clamp(1rem, 1.55vw, 1.35rem)/1.18 Georgia, serif; letter-spacing: -.025em; }
 .product-glaze { display: grid; gap: .35rem; border-block: 1px solid #8D6D4B3E; padding: .48rem 0 .5rem; }
 .product-bottom { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: .35rem .55rem; }
-.swatches { display: flex; align-items: center; flex-wrap: wrap; gap: .32rem; margin-right: auto; }
+.swatches { display: flex; align-items: center; flex-wrap: wrap; gap: .5rem; margin-right: auto; }
 .swatch { flex: none; width: 17px; height: 17px; display: inline-block; border: 1px solid #2B1D1247; border-radius: 50%; }
 button.swatch { cursor: pointer; padding: 0; }
 button.swatch[aria-pressed="true"] { outline: 1px solid var(--text-on-paper); outline-offset: 2px; }
@@ -347,3 +347,7 @@ td small { display: block; font-size: .73rem; color: var(--text-on-paper-muted);
   .table-wrap { overflow: visible; }
   th { color: black; background: #eee; }
 }
+
+/* Touch targets and contrast (audit 2026-12-11). */
+.foot-grid p a { display: inline-block; min-height: 24px; line-height: 24px; }
+#studio-whatsapp span { color: #000; }
