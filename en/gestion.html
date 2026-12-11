@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="theme-color" content="#6B4728">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' https: data:; style-src 'self'; script-src 'self'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' https: data: https://*.google-analytics.com https://www.googletagmanager.com https://*.clarity.ms https://c.bing.com; style-src 'self'; script-src 'self' https://www.googletagmanager.com https://*.clarity.ms; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com https://*.clarity.ms https://c.bing.com">
   <title>Studio Management · SLOW CLAY</title>
   <meta name="description" content="Hand-thrown stoneware, natural glazes, and small collections from the SLOW CLAY studio.">
   <meta name="robots" content="noindex">
@@ -14,7 +14,7 @@
   <link rel="stylesheet" href="../fonts.css">
   <link rel="stylesheet" href="../slow-clay.css">
   <script type="module" src="../slow-clay.js"></script>
-</head>
+<script src="/jb-tracking.js?v=1" defer></script></head>
 <body data-page="admin">
   <div id="app"></div>
   <noscript><h1>Studio Management · SLOW CLAY</h1><p>Enable JavaScript to use this demo.</p></noscript>

@@ -14,7 +14,7 @@
   var OWNER = ds.owner || document.title.split(/[·|]/).pop().trim();
   var CATS = [
     { id: 'necesarias', name: 'Essential', desc: 'Keep the site working: they store your cookie choice and, where there is one, your cart or order in this browser. Always on.', locked: true },
-    { id: 'analitica', name: 'Analytics', desc: ds.analytics || 'Would cover any analytics tool that needs cookies. We count visits with GoatCounter, which sets no cookies, so nothing here is in use right now.' },
+    { id: 'analitica', name: 'Analytics', desc: 'Google Analytics 4 (through Google Tag Manager) measures visits and Microsoft Clarity records masked interactions and heatmaps. They only run if you accept them and may set optional session cookies.' },
     { id: 'marketing', name: ds.marketingName || 'Marketing', desc: ds.marketingEn || 'Third-party content or ads that may set their own cookies. We don’t use any right now.' }
   ];
   var listeners = [], banner = null, dlg = null, lastFocus = null;

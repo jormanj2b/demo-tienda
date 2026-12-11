@@ -14,7 +14,7 @@
   var OWNER = ds.owner || document.title.split(/[·|]/).pop().trim();
   var CATS = [
     { id: 'necesarias', name: 'Necesarias', desc: 'Hacen que el sitio funcione: guardan tu elección de cookies y, si existen, el carrito o el pedido en tu navegador. Siempre activas.', locked: true },
-    { id: 'analitica', name: 'Analítica', desc: ds.analitica || 'Medirían visitas de forma agregada para mejorar el sitio. Ahora mismo no usamos ninguna herramienta de analítica.' },
+    { id: 'analitica', name: 'Analítica', desc: 'Google Analytics 4 (mediante Google Tag Manager) mide visitas y Microsoft Clarity registra interacciones enmascaradas y mapas de calor. Solo se activan si lo aceptas y pueden usar cookies opcionales de sesión.' },
     { id: 'marketing', name: ds.marketingName || 'Marketing', desc: ds.marketing || 'Contenido de terceros o publicidad que puede usar cookies propias. Ahora mismo no usamos ninguna.' }
   ];
   var listeners = [], banner = null, dlg = null, lastFocus = null;
