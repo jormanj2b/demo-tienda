@@ -114,7 +114,7 @@ function footer() {
 
 function hero() {
   return `<section class="hero" aria-labelledby="hero-title">
-    <div class="hero-visual"><img src="${asset('img/solar-cyanotype.webp')}" alt="" width="1983" height="793" fetchpriority="high">${exposureLines}</div>
+    <div class="hero-visual"><picture><source type="image/avif" srcset="${asset('img/solar-cyanotype.avif')}"><img src="${asset('img/solar-cyanotype.webp')}" alt="" width="1983" height="793" fetchpriority="high"></picture>${exposureLines}</div>
     <div class="wrap hero-wrap">
       <div class="hero-copy">
         <p class="eyebrow hero-eyebrow">${t('MÉTODO SOLAR · HORNO DE GRES A 1240 °C', 'SOLAR PROCESS · FIRED AT 1240 °C')}</p>
